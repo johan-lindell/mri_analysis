@@ -1,0 +1,9 @@
+.DS_Store/
+.claude/
+.venv/
+.DS_Store
+__pycache__/
+extract/
+output/
+.env
+*.egg-info/
